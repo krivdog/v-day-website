@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reina — Will you be my Valentine?</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="stage">
+    <h1 class="title">Reina Lopez — will you be my Valentine?</h1>
+
+    <div class="buttons" id="btnArea" aria-hidden="false">
+      <button id="noBtn" class="btn no" aria-label="No">No</button>
+      <button id="yesBtn" class="btn yes" aria-label="Yes">Yes</button>
+    </div>
+  </main>
+
+    <div id="overlay" class="overlay hidden" aria-hidden="true">
+    <div class="celebration">
+      <h2 class="celebrate-text">You said Yes! ❤️</h2>
+      <div class="celebration-top">
+        <img id="userImage" class="user-image hidden" alt="Personal photo">
+        <!-- <div class="hug-wrap"> -->
+          <!-- Simple hugging SVG illustration -->
+          <!-- <svg viewBox="0 0 200 120" class="hug-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hug illustration">
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1">
+              <stop offset="0" stop-color="#ff8da1"/>
+              <stop offset="1" stop-color="#ff5c8a"/>
+            </linearGradient>
+          </defs> -->
+          <!-- Left person -->
+          <!-- <circle cx="60" cy="40" r="14" fill="#ffd6cc" />
+          <rect x="40" y="54" width="40" height="30" rx="10" fill="#ff9fb1" /> -->
+          <!-- Right person -->
+          <!-- <circle cx="140" cy="40" r="14" fill="#ffd6cc" />
+          <rect x="120" y="54" width="40" height="30" rx="10" fill="#ffa8d1" /> -->
+          <!-- Arms hugging -->
+          <!-- <path d="M70 66 C90 56,110 56,130 66" stroke="#ffd6cc" stroke-width="18" stroke-linecap="round" fill="none" opacity="0.95" />
+          <path d="M70 66 C90 76,110 76,130 66" stroke="#ffccd9" stroke-width="14" stroke-linecap="round" fill="none" opacity="0.9" /> -->
+          <!-- Small heart between them -->
+          <!-- <path d="M100 40 C95 28,70 28,70 44 C70 58,85 66,100 78 C115 66,130 58,130 44 C130 28,105 28,100 40 Z" fill="url(#g1)" opacity="0.95" /> -->
+        <!-- </svg>
+        </div> -->
+      </div>
+      <div id="hearts" class="hearts" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
